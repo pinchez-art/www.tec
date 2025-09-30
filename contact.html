@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            if(menu.style.display === 'flex') menu.style.display = 'none';
+            else menu.style.display = 'flex';
+        }
+    </script>
+</head>
+<body style="margin:0; font-family:Arial,sans-serif; background-color:#f9f9f9;">
+
+<header style="position:fixed; top:0; width:100%; background:#0077cc; color:white; z-index:1000; padding:10px 20px; display:flex; flex-direction:column;">
+    <div style="display:flex; align-items:center;">
+        <span onclick="toggleMenu()" style="font-size:28px; cursor:pointer;">☰</span>
+        <h1 style="flex:1; margin:0;">My Store</h1>
+    </div>
+    <div id="menu" style="display:none; flex-direction:column; background:#005fa3; padding:10px;">
+        <a href="index.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Home</a>
+        <a href="about.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">About</a>
+        <a href="watch.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Watches</a>
+        <a href="laptop.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Laptops</a>
+        <a href="charger.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Chargers</a>
+        <a href="contact.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Contact</a>
+        <a href="faq.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">faq</a>
+    </div>
+</header>
+
+<main style="margin-top:80px; padding:20px;">
+    <h2 style="color:#009900;">Contact Us</h2>
+    <p style="color:#333;">You can reach us through the following channels:</p>
+    <ul style="color:#0077cc; list-style:none; padding:0;">
+        <li style="margin-bottom:10px;">
+            Email: <a href="mailto:peterznduta2@gmail.com" style="color:#0077cc; text-decoration:none;">peterznduta2@gmail.com</a>
+        </li>
+        <li style="margin-bottom:10px;">
+            Phone: <a href="tel:+254745833593" style="color:#0077cc; text-decoration:none;">+254 745 833 593</a>
+        </li>
+        <li style="margin-bottom:10px;">
+            WhatsApp: 
+            <a href="https://wa.me/254745833593" target="_blank" style="color:#25D366; text-decoration:none;">
+                <img src="images/whatsapp.png" alt="WhatsApp" style="width:20px; vertical-align:middle; margin-right:5px;">
+                Chat on WhatsApp
+            </a>
+        </li>
+        <li>
+            Address: Nakuru, Kenya
+        </li>
+    </ul>
+    <p style="color:#ff6600;">We are happy to answer any questions and provide support for our customers.</p>
+    <img src="images/watch_2.jpg" alt="Contact" style="width:100%; max-width:600px; display:block; margin:20px auto; border-radius:10px;">
+</main>
+
+<footer style="text-align:center; padding:20px; background:#0077cc; color:white; margin-top:40px;">
+    &copy; 2025 My Store. All Rights Reserved.
+</footer>
+
+</body>
+</html>

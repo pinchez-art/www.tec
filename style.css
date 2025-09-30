@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* Header fixed on top */
+header {
+    display: flex;
+    flex-direction: column;
+    background-color: #0077cc;
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.dashboard {
+    display: flex;
+    align-items: center;
+}
+
+header h1 {
+    flex: 1;
+    margin: 0;
+    font-size: 24px;
+}
+
+.hamburger {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Dashboard menu */
+#menu {
+    display: none; /* Hidden by default */
+    flex-direction: column;
+    background-color: #005fa3;
+    padding: 10px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 0;
+    font-weight: bold;
+}
+
+#menu a:hover {
+    background-color: #004080;
+}
+
+/* Welcome section */
+.welcome {
+    margin-top: 70px; /* Space for fixed header */
+    text-align: center;
+    padding: 50px 20px;
+    background: url('images/laptop_6.jpg') no-repeat center top;
+    background-size: cover;
+}
+
+.welcome h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.welcome p {
+    font-size: 18px;
+}
+
+/* Products section */
+.products-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin: 10px 0 5px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product p {
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0077cc;
+    color: white;
+    margin-top: 40px;
+}

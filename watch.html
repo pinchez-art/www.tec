@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watches</title>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            if(menu.style.display === 'flex') menu.style.display = 'none';
+            else menu.style.display = 'flex';
+        }
+    </script>
+</head>
+<body style="margin:0; font-family:Arial,sans-serif; background-color:#f9f9f9;">
+
+<header style="position:fixed; top:0; width:100%; background:#0077cc; color:white; z-index:1000; padding:10px 20px; display:flex; flex-direction:column;">
+    <div style="display:flex; align-items:center;">
+        <span onclick="toggleMenu()" style="font-size:28px; cursor:pointer;">☰</span>
+        <h1 style="flex:1; margin:0;">My Store</h1>
+    </div>
+    <div id="menu" style="display:none; flex-direction:column; background:#005fa3; padding:10px;">
+        <a href="index.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Home</a>
+        <a href="about.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">About</a>
+        <a href="watch.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Watches</a>
+        <a href="laptop.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Laptops</a>
+        <a href="charger.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Chargers</a>
+        <a href="contact.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Contact</a>
+        <a href="faq.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">FAQ</a>
+    </div>
+</header>
+
+<main style="margin-top:80px; padding:20px;">
+    <h2 style="color:#9900ff; text-align:center; margin-bottom:20px;">Our Stylish Watches</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+        
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_2.jpg" alt="Watch 2" style="width:100%; border-radius:10px;">
+            <h3 style="color:#ff6600; margin:10px 0 5px;">Watch 2</h3>
+            <p style="color:#333; font-size:14px;">Elegant and stylish for everyday use.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_3.jpg" alt="Watch 3" style="width:100%; border-radius:10px;">
+            <h3 style="color:#0099ff; margin:10px 0 5px;">Watch 3</h3>
+            <p style="color:#555; font-size:14px;">Classic design, high precision.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_4.jpg" alt="Watch 4" style="width:100%; border-radius:10px;">
+            <h3 style="color:#cc00cc; margin:10px 0 5px;">Watch 4</h3>
+            <p style="color:#333; font-size:14px;">Perfect for sports and outdoor activities.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_5.jpg" alt="Watch 5" style="width:100%; border-radius:10px;">
+            <h3 style="color:#9900ff; margin:10px 0 5px;">Watch 5</h3>
+            <p style="color:#555; font-size:14px;">Trendy and modern design.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_6.jpg" alt="Watch 6" style="width:100%; border-radius:10px;">
+            <h3 style="color:#00ccff; margin:10px 0 5px;">Watch 6</h3>
+            <p style="color:#333; font-size:14px;">Lightweight and durable.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_7.jpg" alt="Watch 7" style="width:100%; border-radius:10px;">
+            <h3 style="color:#ff3300; margin:10px 0 5px;">Watch 7</h3>
+            <p style="color:#555; font-size:14px;">Perfect for gifting and daily use.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_8.jpg" alt="Watch 8" style="width:100%; border-radius:10px;">
+            <h3 style="color:#00cc66; margin:10px 0 5px;">Watch 8</h3>
+            <p style="color:#333; font-size:14px;">Modern design with excellent build quality.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_9.jpg" alt="Watch 9" style="width:100%; border-radius:10px;">
+            <h3 style="color:#ff6600; margin:10px 0 5px;">Watch 9</h3>
+            <p style="color:#555; font-size:14px;">Stylish and durable for everyday use.</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:10px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+            <img src="images/watch_10.jpg" alt="Watch 10" style="width:100%; border-radius:10px;">
+            <h3 style="color:#9900cc; margin:10px 0 5px;">Watch 10</h3>
+            <p style="color:#333; font-size:14px;">Elegant design with precise movement.</p>
+        </div>
+
+    </div>
+</main>
+
+<footer style="text-align:center; padding:20px; background:#0077cc; color:white; margin-top:40px;">
+    &copy; 2025 My Store. All Rights Reserved.
+</footer>
+
+</body>
+</html>

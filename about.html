@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            if(menu.style.display === 'flex') menu.style.display = 'none';
+            else menu.style.display = 'flex';
+        }
+    </script>
+</head>
+<body style="margin:0; font-family:Arial,sans-serif; background-color:#f9f9f9;">
+
+<header style="position:fixed; top:0; width:100%; background:#0077cc; color:white; z-index:1000; padding:10px 20px; display:flex; flex-direction:column;">
+    <div style="display:flex; align-items:center;">
+        <span onclick="toggleMenu()" style="font-size:28px; cursor:pointer;">☰</span>
+        <h1 style="flex:1; margin:0;">My Store</h1>
+    </div>
+    <div id="menu" style="display:none; flex-direction:column; background:#005fa3; padding:10px;">
+        <a href="index.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Home</a>
+        <a href="about.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">About</a>
+        <a href="watch.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Watches</a>
+        <a href="laptop.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Laptops</a>
+        <a href="charger.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Chargers</a>
+        <a href="contact.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">Contact</a>
+        <a href="faq.html" style="color:white; text-decoration:none; padding:8px 0; font-weight:bold;">faq</a>
+    </div>
+</header>
+
+<main style="margin-top:80px; padding:20px;">
+    <h2 style="color:#ff0000;">About My Store</h2>
+    <p style="color:#333;">We are dedicated to providing high-quality laptops, watches, and chargers to our customers. Our mission is to combine excellent products with top-notch customer service.</p>
+    <p style="color:#0077cc;">We carefully select every product to ensure durability and satisfaction. Your happiness is our priority.</p>
+    <img src="images/laptop_1.jpg" alt="Store" style="width:100%; max-width:600px; display:block; margin:20px auto; border-radius:10px;">
+</main>
+
+<footer style="text-align:center; padding:20px; background:#0077cc; color:white; margin-top:40px;">
+    &copy; 2025 My Store. All Rights Reserved.
+</footer>
+
+</body>
+</html>
